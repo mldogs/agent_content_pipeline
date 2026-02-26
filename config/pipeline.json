@@ -1,0 +1,37 @@
+{
+  "researcher": {
+    "max_turns": 5,
+    "timeout_seconds": 600,
+    "max_topics": 10,
+    "allowed_tools": ["WebSearch", "WebFetch", "Read"]
+  },
+  "editor": {
+    "max_turns": 1,
+    "timeout_seconds": 300,
+    "relevance_threshold": 0.6,
+    "novelty_threshold": 0.5
+  },
+  "manager": {
+    "max_turns": 1,
+    "timeout_seconds": 120
+  },
+  "writer": {
+    "max_turns": 1,
+    "timeout_seconds": 300
+  },
+  "designer": {
+    "max_turns": 1,
+    "timeout_seconds": 120,
+    "image_model": "google/gemini-2.0-flash-exp:free",
+    "image_fallback_model": "nanobanana/nanobanana-3"
+  },
+  "comment_reply": {
+    "max_turns": 1,
+    "timeout_seconds": 120
+  },
+  "retry": {
+    "max_retries": 3,
+    "backoff_seconds": [30, 60, 120]
+  },
+  "engagement_snapshots": ["24h", "48h", "7d", "30d"]
+}

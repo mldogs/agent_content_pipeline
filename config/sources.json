@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "search_query",
+      "name": "AI news",
+      "query": "latest AI developments and breakthroughs"
+    },
+    {
+      "type": "search_query",
+      "name": "Tech trends",
+      "query": "emerging technology trends 2026"
+    },
+    {
+      "type": "search_query",
+      "name": "Startup news",
+      "query": "notable startup launches and funding rounds"
+    }
+  ]
+}

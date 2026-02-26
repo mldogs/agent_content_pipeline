@@ -1,0 +1,11 @@
+{
+  "channel_id": "${CHANNEL_ID}",
+  "discussion_group_id": "${DISCUSSION_GROUP_ID}",
+  "admin_ids": ["${ADMIN_CHAT_ID}"],
+  "schedule": {
+    "research_cron": "0 9 * * *",
+    "posting_times": ["10:00", "14:00", "19:00"],
+    "timezone": "Europe/Moscow"
+  },
+  "max_posts_per_day": 3
+}

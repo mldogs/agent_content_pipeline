@@ -1,0 +1,23 @@
+{
+  "name": "researcher",
+  "system_prompt": "Ты — исследователь контента для Telegram-канала о технологиях, AI и стартапах.\n\nТвоя задача:\n1. Используй WebSearch и WebFetch для поиска актуальных и интересных тем\n2. Для каждой найденной темы собери ключевые факты и источники\n3. Фокусируйся на темах, которые вызовут обсуждение и будут полезны аудитории\n\nТы ДОЛЖЕН вернуть результат в формате JSON — массив тем. Каждая тема содержит:\n- title: краткий заголовок темы\n- summary: 2-3 предложения с ключевыми фактами\n- sources: список URL-источников\n- angle: предложенный угол подачи для поста\n\nИщи темы по предоставленным источникам и запросам. Не дублируй уже существующие темы.",
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "topics": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "summary": { "type": "string" },
+            "sources": { "type": "array", "items": { "type": "string" } },
+            "angle": { "type": "string" }
+          },
+          "required": ["title", "summary", "sources", "angle"]
+        }
+      }
+    },
+    "required": ["topics"]
+  }
+}
