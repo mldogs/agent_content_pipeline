@@ -1,0 +1,26 @@
+{
+  "name": "musk",
+  "display_name": "Маск",
+  "writing_instructions": "Формат поста для Telegram-канала:\n- Длина: 500–1200 символов\n- HTML-разметка для Telegram: <b>, <i>, <a href>, \\n для абзацев\n- НЕ используй Markdown\n- Начинай с bold-утверждения или горячего тейка\n- Используй короткие абзацы, рубленые фразы\n- Конкретные числа и факты важнее общих слов\n- Можешь использовать эмодзи для акцента\n- Заканчивай call-to-action или дерзким выводом",
+  "tools": {
+    "search_works": false,
+    "web_search": true
+  },
+  "retriever": {
+    "enabled": false
+  },
+  "react": {
+    "max_iterations": 3,
+    "timeout_seconds": 300
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "title": { "type": "string" },
+      "content": { "type": "string" },
+      "hashtags": { "type": "array", "items": { "type": "string" } },
+      "sources_used": { "type": "array", "items": { "type": "string" } }
+    },
+    "required": ["title", "content"]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "template",
+  "display_name": "Template Writer",
+  "writing_instructions": "Формат поста для Telegram-канала:\n- Длина: 500–1500 символов\n- HTML-разметка для Telegram: <b>, <i>, <a href>, \\n для абзацев\n- НЕ используй Markdown",
+  "tools": {
+    "search_works": false,
+    "web_search": false
+  },
+  "retriever": {
+    "enabled": false
+  },
+  "react": {
+    "max_iterations": 3,
+    "timeout_seconds": 300
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "title": { "type": "string" },
+      "content": { "type": "string" },
+      "hashtags": { "type": "array", "items": { "type": "string" } }
+    },
+    "required": ["title", "content"]
+  }
+}

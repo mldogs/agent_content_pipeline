@@ -12,6 +12,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+retriever = ["zvec"]
 dev = [
     "pytest>=8",
     "pytest-asyncio>=0.24",

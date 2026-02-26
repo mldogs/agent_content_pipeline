@@ -1,0 +1,29 @@
+{
+  "name": "jung",
+  "display_name": "Юнг",
+  "writing_instructions": "Формат поста для Telegram-канала:\n- Длина: 800–1500 символов\n- HTML-разметка для Telegram: <b>, <i>, <a href>, \\n для абзацев\n- НЕ используй Markdown\n- Начинай с цепляющего утверждения или метафоры\n- Развивай мысль спирально: от конкретного к архетипическому и обратно\n- Заканчивай ясным выводом или практическим ориентиром\n- Можешь использовать 1-2 эмодзи, но не злоупотребляй\n- Вплетай немецкие/латинские термины с пояснением где уместно",
+  "tools": {
+    "search_works": true,
+    "web_search": false
+  },
+  "retriever": {
+    "enabled": true,
+    "index_dir": "data/retriever/jung",
+    "mode": "hybrid_rrf",
+    "top_k": 3
+  },
+  "react": {
+    "max_iterations": 5,
+    "timeout_seconds": 600
+  },
+  "output_schema": {
+    "type": "object",
+    "properties": {
+      "title": { "type": "string" },
+      "content": { "type": "string" },
+      "hashtags": { "type": "array", "items": { "type": "string" } },
+      "sources_used": { "type": "array", "items": { "type": "string" } }
+    },
+    "required": ["title", "content"]
+  }
+}
